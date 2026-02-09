@@ -1,0 +1,139 @@
+{
+  "timestamp": "2026-02-02T21:54:15.435565",
+  "total_tests": 21,
+  "passed": 19,
+  "failed": 2,
+  "success_rate": 90.5,
+  "test_details": [
+    {
+      "test": "Root API",
+      "status": "PASSED",
+      "endpoint": "api/",
+      "status_code": 200
+    },
+    {
+      "test": "Create Doctor (ПЛМ)",
+      "status": "FAILED",
+      "endpoint": "api/doctors",
+      "expected": 200,
+      "actual": 400,
+      "error": "{\"detail\":\"Doctor with short_name 'ПЛМ' already exists\"}"
+    },
+    {
+      "test": "Create Doctor (ОСЛ)",
+      "status": "FAILED",
+      "endpoint": "api/doctors",
+      "expected": 200,
+      "actual": 400,
+      "error": "{\"detail\":\"Doctor with short_name 'ОСЛ' already exists\"}"
+    },
+    {
+      "test": "Get Doctors",
+      "status": "PASSED",
+      "endpoint": "api/doctors",
+      "status_code": 200
+    },
+    {
+      "test": "Create Service (Консультація лікаря)",
+      "status": "PASSED",
+      "endpoint": "api/services",
+      "status_code": 200
+    },
+    {
+      "test": "Create Service (УЗД обстеження)",
+      "status": "PASSED",
+      "endpoint": "api/services",
+      "status_code": 200
+    },
+    {
+      "test": "Create Service (ЕКГ)",
+      "status": "PASSED",
+      "endpoint": "api/services",
+      "status_code": 200
+    },
+    {
+      "test": "Get Services",
+      "status": "PASSED",
+      "endpoint": "api/services",
+      "status_code": 200
+    },
+    {
+      "test": "Get Incomes",
+      "status": "PASSED",
+      "endpoint": "api/incomes",
+      "status_code": 200
+    },
+    {
+      "test": "Create Expense (Комунальні послуги)",
+      "status": "PASSED",
+      "endpoint": "api/expenses",
+      "status_code": 200
+    },
+    {
+      "test": "Create Expense (Медикаменти та медтовари)",
+      "status": "PASSED",
+      "endpoint": "api/expenses",
+      "status_code": 200
+    },
+    {
+      "test": "Create Expense (Інтернет)",
+      "status": "PASSED",
+      "endpoint": "api/expenses",
+      "status_code": 200
+    },
+    {
+      "test": "Get Expenses",
+      "status": "PASSED",
+      "endpoint": "api/expenses",
+      "status_code": 200
+    },
+    {
+      "test": "Dashboard Stats (2/2026)",
+      "status": "PASSED",
+      "endpoint": "api/dashboard/stats?month=2&year=2026",
+      "status_code": 200
+    },
+    {
+      "test": "Get Documents",
+      "status": "PASSED",
+      "endpoint": "api/documents",
+      "status_code": 200
+    },
+    {
+      "test": "Get Monthly Services",
+      "status": "PASSED",
+      "endpoint": "api/monthly-services",
+      "status_code": 200
+    },
+    {
+      "test": "Create Cash Balance (2/2026)",
+      "status": "PASSED",
+      "endpoint": "api/cash-balance",
+      "status_code": 200
+    },
+    {
+      "test": "Get Cash Balance (2/2026)",
+      "status": "PASSED",
+      "endpoint": "api/cash-balance/2/2026",
+      "status_code": 200
+    },
+    {
+      "test": "Get All Cash Balances",
+      "status": "PASSED",
+      "endpoint": "api/cash-balance",
+      "status_code": 200
+    },
+    {
+      "test": "Create Shared Report",
+      "status": "PASSED",
+      "endpoint": "api/reports/share",
+      "status_code": 200
+    },
+    {
+      "test": "Get Shared Report",
+      "status": "PASSED",
+      "endpoint": "api/reports/share/51e59fb1-81d",
+      "status_code": 200
+    }
+  ]
+}

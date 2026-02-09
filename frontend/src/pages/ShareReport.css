@@ -1,0 +1,428 @@
+.share-report-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0F0F12 0%, #1A1A1D 100%);
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Header - Compact */
+.share-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  background: rgba(40, 40, 48, 0.6);
+  border-radius: 12px;
+  border: 1px solid rgba(255, 140, 0, 0.2);
+}
+
+.share-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.share-logo img {
+  width: 32px;
+  height: 32px;
+}
+
+.share-logo span {
+  font-size: 16px;
+  font-weight: 700;
+  background: linear-gradient(135deg, #FF8C00 0%, #FFA500 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.share-expiry {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.expiry-label {
+  font-size: 10px;
+  color: #888888;
+}
+
+.expiry-days {
+  font-size: 18px;
+  font-weight: 700;
+  color: #10B981;
+}
+
+/* Title - Compact */
+.share-title {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.share-title h1 {
+  font-size: 1.5rem;
+  margin-bottom: 4px;
+  color: #FFFFFF;
+}
+
+.share-title p {
+  color: #888888;
+  font-size: 12px;
+}
+
+/* Tabs */
+.doctor-tabs {
+  margin-bottom: 16px;
+}
+
+.tabs-list-share {
+  background: rgba(40, 40, 48, 0.6);
+  border-radius: 12px;
+  padding: 4px;
+  border: 1px solid rgba(255, 140, 0, 0.15);
+}
+
+/* Stats Compact */
+.share-stats-compact {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.stat-mini {
+  background: rgba(40, 40, 48, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+}
+
+.stat-mini.highlight-stat {
+  background: rgba(255, 140, 0, 0.15);
+  border-color: rgba(255, 140, 0, 0.3);
+}
+
+.stat-mini-label {
+  font-size: 10px;
+  color: #888888;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.stat-mini-value {
+  font-size: 18px;
+  font-weight: 700;
+  color: #FFFFFF;
+}
+
+.highlight-stat .stat-mini-value {
+  color: #FFA500;
+}
+
+/* Charts Row */
+.charts-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.chart-card {
+  background: rgba(40, 40, 48, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.chart-card h4 {
+  color: #FFA500;
+  font-size: 13px;
+  margin-bottom: 10px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.chart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.chart-header h4 {
+  margin: 0;
+  text-align: left;
+}
+
+.btn-toggle-chart {
+  background: rgba(255, 140, 0, 0.15);
+  border: 1px solid rgba(255, 140, 0, 0.3);
+  color: #FFA500;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-toggle-chart:hover {
+  background: rgba(255, 140, 0, 0.25);
+  box-shadow: 0 0 15px rgba(255, 140, 0, 0.3);
+}
+
+/* Table - Compact */
+.share-table-section {
+  background: rgba(40, 40, 48, 0.6);
+  border-radius: 12px;
+  padding: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  margin-bottom: 16px;
+}
+
+.table-wrapper-compact {
+  overflow-x: auto;
+}
+
+.share-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+}
+
+.share-table th {
+  padding: 8px 6px;
+  background: rgba(255, 140, 0, 0.15);
+  color: #FFA500;
+  font-size: 10px;
+  text-transform: uppercase;
+  border-bottom: 2px solid rgba(255, 140, 0, 0.4);
+  text-align: center;
+}
+
+.share-table td {
+  padding: 8px 6px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  color: #CCCCCC;
+  text-align: center;
+}
+
+.share-table .revenue-cell {
+  color: #10B981;
+}
+
+.share-table .highlight-cell {
+  color: #FFA500;
+  font-weight: 600;
+}
+
+.share-table .income-cell {
+  color: #A78BFA;
+  font-weight: 700;
+}
+
+.share-table tfoot {
+  background: rgba(255, 140, 0, 0.1);
+}
+
+.share-table tfoot td {
+  padding: 10px 6px;
+  border-top: 2px solid #FF8C00;
+  color: #FFA500;
+}
+
+/* Footer - Compact */
+.share-footer {
+  text-align: center;
+  padding: 16px;
+  color: #666666;
+  font-size: 11px;
+}
+
+.share-footer p {
+  margin-bottom: 4px;
+}
+
+.expiry-warning {
+  color: #888888;
+  font-size: 10px;
+}
+
+/* Loading/Error */
+.loading-container,
+.error-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  gap: 16px;
+}
+
+.error-icon {
+  font-size: 60px;
+}
+
+.error-container h2 {
+  color: #EF4444;
+  font-size: 20px;
+}
+
+
+/* Mobile - ULTRA Compact - Fits Screen */
+@media (max-width: 767px) {
+  .share-report-page {
+    padding: 6px;
+    font-size: 11px;
+  }
+
+  .share-header {
+    padding: 6px;
+    margin-bottom: 6px;
+  }
+
+  .share-logo img {
+    width: 22px;
+    height: 22px;
+  }
+
+  .share-logo span {
+    font-size: 11px;
+  }
+
+  .expiry-label {
+    font-size: 7px;
+  }
+
+  .expiry-days {
+    font-size: 12px;
+  }
+
+  .share-title {
+    margin-bottom: 6px;
+  }
+
+  .share-title h1 {
+    font-size: 0.85rem;
+    line-height: 1.2;
+    max-height: 2.4em;
+    overflow: hidden;
+  }
+
+  .share-title p {
+    font-size: 8px;
+  }
+
+  .tabs-list-share {
+    padding: 2px;
+  }
+
+  .doctor-tabs [data-radix-tabs-trigger] {
+    padding: 4px 8px;
+    font-size: 10px;
+  }
+
+  .share-stats-compact {
+    grid-template-columns: 1fr;
+    gap: 4px;
+    margin-bottom: 6px;
+  }
+
+  .stat-mini {
+    padding: 5px 8px;
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .stat-mini-label {
+    font-size: 8px;
+    margin: 0;
+  }
+
+  .stat-mini-value {
+    font-size: 13px;
+  }
+
+  .charts-row {
+    gap: 6px;
+    margin-bottom: 6px;
+  }
+
+  .chart-card {
+    padding: 8px;
+    min-height: auto;
+    overflow: visible;
+  }
+
+  .chart-header {
+    margin-bottom: 6px;
+  }
+
+  .chart-header h4 {
+    font-size: 8px;
+  }
+
+  .btn-toggle-chart {
+    padding: 2px 6px;
+    font-size: 7px;
+  }
+
+  /* Remove height constraints - let Recharts render naturally */
+  .chart-card .recharts-wrapper {
+    height: auto !important;
+  }
+
+  .chart-card svg {
+    max-height: 220px;
+  }
+
+  /* Show legend on mobile with smaller font */
+  .recharts-legend-wrapper {
+    font-size: 8px !important;
+  }
+
+  .recharts-legend-item {
+    font-size: 8px !important;
+  }
+
+  .recharts-legend-item-text {
+    font-size: 8px !important;
+  }
+
+  .share-table-section {
+    padding: 6px;
+    margin-bottom: 6px;
+  }
+
+  .share-table {
+    font-size: 7px;
+  }
+
+  .share-table th {
+    padding: 4px 2px;
+    font-size: 6px;
+  }
+
+  .share-table td {
+    padding: 4px 2px;
+  }
+
+  .share-table tfoot td {
+    padding: 5px 2px;
+  }
+
+  .share-footer {
+    padding: 6px;
+    font-size: 7px;
+  }
+
+  .share-footer p {
+    margin-bottom: 2px;
+  }
+
+  .expiry-warning {
+    font-size: 6px;
+  }
+}
